@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/logo.jpg'],
+      includeAssets: ['icons/logo.png', 'icons/logo.jpg'],
       manifest: {
         name: 'GCG Supply Co.',
         short_name: 'GCG Supply',
